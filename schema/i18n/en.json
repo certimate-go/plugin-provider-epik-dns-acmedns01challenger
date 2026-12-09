@@ -1,0 +1,6 @@
+{
+  "plugin.epik-dns.name": "Epik",
+  "plugin.epik-dns.description": "ACME DNS-01 via Epik.",
+  "plugin.epik-dns.access.signature": "Epik API signature (https://registrar.epik.com/account/api-settings/)",
+  "plugin.epik-dns.config.httpTimeout": "API request timeout in seconds"
+}

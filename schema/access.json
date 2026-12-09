@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "epik-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "signature",
+        "valueType": "text",
+        "labelKey": "plugin.epik-dns.access.signature",
+        "required": true
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "epik-dns",
+  "category": "apply",
+  "schema": {
+    "columns": [
+      {
+        "name": "httpTimeout",
+        "valueType": "number",
+        "labelKey": "plugin.epik-dns.config.httpTimeout"
+      }
+    ]
+  }
+}

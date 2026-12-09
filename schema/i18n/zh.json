@@ -1,0 +1,6 @@
+{
+  "plugin.epik-dns.name": "Epik",
+  "plugin.epik-dns.description": "通过 Epik 完成 ACME DNS-01 验证。",
+  "plugin.epik-dns.access.signature": "签名",
+  "plugin.epik-dns.config.httpTimeout": "HTTP 超时"
+}

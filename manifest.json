@@ -1,0 +1,14 @@
+{
+  "version": "0.1.0",
+  "provider_type": "epik-dns",
+  "access_provider_type": "epik-dns",
+  "capability": "dns",
+  "protocol_version": 4,
+  "binary": "epik-dns.exe",
+  "icon": "icon.png",
+  "usages": [
+    "dns"
+  ],
+  "display_name_key": "plugin.epik-dns.name",
+  "description": "ACME DNS-01 via Epik."
+}
